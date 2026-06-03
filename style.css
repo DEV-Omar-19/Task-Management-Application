@@ -1,0 +1,214 @@
+*{
+    font-family: monospace;
+    font-weight: bold;
+}
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("images/background.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#tasks-board{
+    position: relative;
+
+    width: 800px;
+    height: 400px;
+
+    background-color: black;
+
+    border: none;
+    border-radius: 20px;
+
+    box-shadow: 0px 0px 20px darkgray;
+
+    padding-top: 100px;
+    padding-bottom: 20px;
+
+    box-sizing: border-box;
+
+    overflow-y: auto;
+}
+
+#tasks-board::-webkit-scrollbar {
+    display: none;
+}
+
+#task{
+    top: 20px;
+    position: absolute;
+    width: 500px;
+    height: 30px;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    font-size: 15px;
+    left: 10%;
+}
+#add{
+    top: 20px;
+    position: absolute;
+    width: 100px;
+    height: 60px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    right: 10%;
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#add:hover{
+    background-color: grey;
+    cursor: pointer;
+}
+
+.task-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 700px;
+
+    margin-top: 20px;
+    margin-left: 50px;
+
+    padding: 10px;
+
+    background-color: #222;
+
+    border-radius: 10px;
+
+    color: yellow;
+    font-size: 20px;
+}
+
+.remove{
+    background-color: red;
+    border: none;
+
+    width: 75px;
+    height: 30px;
+
+    border-radius: 10px;
+
+    transition: 300ms;
+}
+
+.remove:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+#clear{
+    background-color: red;
+    font-size: 15px;
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 10%;
+    z-index: 999;
+
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#clear:hover{
+    background-color: darkred;
+    cursor: pointer;
+}
+
+#tasks_counter{
+    position: absolute;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    z-index: 999;
+    width: 180px;
+    height: 25px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    top: 3%;
+}
+
+#all{
+    position: absolute;
+    width: 100px;
+    height: 35px;
+    background-color: white;
+    left: 50%;
+    top: 10%;
+    border-radius: 20px;
+    display: none;
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#all:hover{
+    background-color: darkgray;
+    cursor: pointer;
+}
+
+#active{
+    position: absolute;
+    width: 100px;
+    height: 35px;
+    background-color: white;
+    left: 60%;
+    top: 10%;
+    border-radius: 20px;
+    display: none;
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#active:hover{
+    background-color: darkgray;
+    cursor: pointer;
+}
+
+#completed{
+    position: absolute;
+    width: 100px;
+    height: 35px;
+    background-color: white;
+    left: 70%;
+    top: 10%;
+    border-radius: 20px;
+    display: none;
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#completed:hover{
+    background-color: darkgray;
+    cursor: pointer;
+}
+
+#filter{
+    position: absolute;
+    width: 100px;
+    height: 35px;
+    background-color: white;
+    left: 70%;
+    top: 10%;
+    border-radius: 20px;
+
+    transition: background-color, cursor;
+    transition-duration: 300ms;
+}
+#filter:hover{
+    background-color: darkgray;
+    cursor: pointer;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tasks manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input  id="tasks_counter" value="Total Tasks : .." disabled>
+
+    <button id="filter" onclick="open_filter()">Filter</button>
+    <button id="all">All</button>
+    <button id="active">Active</button>
+    <button id="completed">Completed</button>
+
+    <button id="clear">Clear All</button>
+    <div id="tasks-board">
+        <input type="text" id="task" placeholder="Add new tasks to the list" maxlength="55">
+        <button id="add" onclick="add()">Add</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
